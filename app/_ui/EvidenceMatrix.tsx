@@ -64,6 +64,7 @@ export default function EvidenceMatrix({
           <li key={row} className="rounded-[8px] border border-vr-line px-3 py-2.5">
             <div className="flex items-baseline justify-between gap-3">
               <Link
+                prefetch={false}
                 href={href(filter.tissue === row ? undefined : row, undefined)}
                 className={`vr-focus text-[14px] ${row === NOT_STATED ? "text-vr-muted" : "text-vr-ink"} ${filter.tissue === row ? "underline decoration-vr-accent" : ""}`}
               >
@@ -79,6 +80,7 @@ export default function EvidenceMatrix({
                   return (
                     <Link
                       key={col}
+                      prefetch={false}
                       href={selected(row, col) ? href(undefined, undefined) : href(row, col)}
                       className={`vr-focus vr-num rounded-[4px] border px-2 py-1 text-[12px] ${
                         selected(row, col) ? "border-vr-ink" : "border-vr-line-strong"
@@ -111,6 +113,7 @@ export default function EvidenceMatrix({
                   className={`p-0 text-center align-bottom font-normal ${compact ? "min-w-[46px] text-[11px]" : "min-w-[68px]"}`}
                 >
                   <Link
+                    prefetch={false}
                     href={href(undefined, filter.model === col ? undefined : col)}
                     className={`vr-focus block rounded-[4px] ${compact ? "px-0.5" : "px-1"} py-1.5 leading-4 hover:text-vr-ink ${
                       col === NOT_STATED ? "vr-hatch text-vr-muted" : "text-vr-muted"
@@ -130,6 +133,7 @@ export default function EvidenceMatrix({
               <tr key={row}>
                 <th scope="row" className="p-0 text-left font-normal">
                   <Link
+                    prefetch={false}
                     href={href(filter.tissue === row ? undefined : row, undefined)}
                     className={`vr-focus block rounded-[4px] ${compact ? "px-1.5" : "px-2"} ${cellPad} hover:text-vr-ink ${
                       row === NOT_STATED ? "vr-hatch text-vr-muted" : "text-vr-ink"
@@ -145,6 +149,7 @@ export default function EvidenceMatrix({
                     <td key={col} className="p-0 text-center">
                       {n > 0 ? (
                         <Link
+                          prefetch={false}
                           href={
                             selected(row, col)
                               ? href(undefined, undefined)

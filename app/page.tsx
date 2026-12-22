@@ -112,6 +112,7 @@ export default function HomePage() {
               {["AAV9", "AAV-PHP.B", "MC5", "BAAV"].map((name) => (
                 <Link
                   key={name}
+                  prefetch={false}
                   href={`/results?q=${encodeURIComponent(name)}`}
                   className="vr-focus rounded-[6px] border border-vr-line-strong px-2.5 py-1 font-vr-mono text-[12px] text-vr-ink transition-colors hover:border-vr-accent hover:text-vr-accent"
                 >
@@ -148,6 +149,7 @@ export default function HomePage() {
                 illustration, not VectoRank data
               </span>
               <Link
+                prefetch={false}
                 href={dossierHref(lead.candidate_id, {}, {}, null)}
                 className="vr-focus absolute inset-x-5 bottom-5 flex flex-wrap items-center justify-between gap-x-6 gap-y-1 rounded-[10px] border border-vr-line-strong bg-vr-bg/85 px-4 py-3 backdrop-blur transition-colors hover:border-vr-accent"
               >
@@ -221,6 +223,7 @@ export default function HomePage() {
                 {rows.map((r) => (
                   <li key={r.profile.candidate_id}>
                     <Link
+                      prefetch={false}
                       href={dossierHref(r.profile.candidate_id, LENS, {}, null)}
                       className="vr-row vr-focus grid grid-cols-[1fr_auto_auto] items-baseline gap-x-5 px-4 py-3 text-[13px]"
                     >

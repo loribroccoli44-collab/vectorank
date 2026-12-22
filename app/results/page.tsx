@@ -44,6 +44,7 @@ function CompactRow({
   return (
     <li className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-vr-line py-2.5 last:border-b-0">
       <Link
+        prefetch={false}
         href={dossierHref(result.profile.candidate_id, ctx, {}, null)}
         className="vr-focus text-[14px] text-vr-ink underline-offset-4 hover:underline"
       >

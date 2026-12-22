@@ -58,6 +58,7 @@ export default function CandidateCard({
       <div className="min-w-0">
         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
           <Link
+            prefetch={false}
             href={href}
             className="vr-display vr-focus break-words text-[22px] font-semibold leading-tight text-vr-ink after:absolute after:inset-0 after:content-['']"
           >
@@ -109,7 +110,7 @@ export default function CandidateCard({
       </div>
 
       <div className="relative z-10 flex items-center lg:justify-end">
-        <Link href={href} className="vr-cta vr-focus whitespace-nowrap px-4 py-2 text-[13px]">
+        <Link href={href} prefetch={false} className="vr-cta vr-focus whitespace-nowrap px-4 py-2 text-[13px]">
           View capsid profile →
         </Link>
       </div>
